@@ -9,7 +9,8 @@
   
 4. Temp -> StagingArea -> res -> values -> strings.xmlに下記を追記。  
    `<string name="app_id">Application ID</string>`  
-　　　　　　　　　　　　　　↳ここにGooglePlayConsoleのアプリIDを入力(テスト用：ca-app-pub-3940256099942544~3347511713)  
+   Application IDの部分にGooglePlayConsoleのアプリIDを入力  
+   (テスト用：ca-app-pub-3940256099942544~3347511713)  
 
 5. Force Resolveを実行
 
