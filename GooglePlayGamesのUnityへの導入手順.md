@@ -1,13 +1,14 @@
-1. 後でTempファイルの中をいじるので、まずビルドしてTempファイルを作成する。（ビルドしないとTempファイルが作成されないので）  
+※2019/09/10時点での導入手順  
+1. GooglePlayGamesのプラグイン（バージョンは0.9.64）をプロジェクトにインポート  
   
-2. GooglePlayGamesの最新のプラグインをプロジェクトにインポート  
+2. C:\Users\ユーザー名\AppData\Local\Android\Sdk\extras\google に入ってる「google-play-services」を  
+   Asset/Plugin/Androidの中へコピー。macはファイルの場所わかんないので頑張って調べてちょ。 
   
-3. Asset -> GooglePlayGames -> Plugin -> Android -> GooglePlayGamesManifest.plugin -> AndroidManifest.xmlに下記を追記。  
+3. UnityメニューバーのWindow > Google Play Games > Setup > Android setup...をクリック。  
+   GooglePlayConsoleで取得したリソースを入力し、set upをクリック。  
+  
+4. Asset\GooglePlayGames\Plugin\Android\GooglePlayGamesManifest.plugin\AndroidManifest.xmlに次の内容を追記。 
+   似たようなのが上らへんにあるのでそれのすぐ下に入力すればおｋ。   
    `<uses-permission android:name="android.permission.INTERNET"/>`    
   
-5. Force Resolveを実行  
-  
-6. 実績やリーダーボードを作成しているなら…  
-   Window > Google Play Games > Setup > Android setup...をクリック。  
-   開いたウィンドウのResources DefinitionにGooglePlayConsoleから取得して  
-   きたリソースを入力。set upをクリック。  
+5. UnityメニューバーのAsset > Play Services Resolver > Android Resolver > Force Resolveを実行  
