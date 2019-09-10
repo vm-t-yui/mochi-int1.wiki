@@ -1,5 +1,5 @@
-※2019/09/10時点での導入手順。  
-　PlayServicesResolverは最新のやつを別でダウンロードしてきてAssetsファイル直下に入れてください。  
+> ※2019/09/10時点での導入手順。  
+　PlayServicesResolverは最新のやつを別でダウンロードしてきてAssetsファイル直下に入れてください。 
   
 1. GooglePlayGamesのプラグイン（バージョンは0.9.64）をプロジェクトにインポート  
    インポートするときは、PlayServicesResolverのチェックを外す。
